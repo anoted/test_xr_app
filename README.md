@@ -2,6 +2,22 @@
 
 This is a Meta Ray-Ban Display **Web App**, not a WebXR or Quest app. It is designed for the glasses' 600 × 600 additive display and uses D-pad input from the Meta Neural Band.
 
+## Camera text cards for Android
+
+The `android/` directory contains the native Android companion needed for camera-driven display content. It uses Meta's Device Access Toolkit to capture an explicit still from the glasses camera, runs OCR locally with ML Kit, then sends the first three recognized text blocks to the Display as high-contrast card UI. The cards remain on the glasses until the next scan; they are not world-anchored, because Meta's current Display API does not provide spatial anchors.
+
+Camera use is explicit: tap **Start glasses reader**, then **Read text now**. The camera image stays on the phone; only recognized text is sent to the glasses.
+
+### Build the Android companion
+
+1. Install Android Studio and use JDK 17.
+2. Create `android/local.properties` from `android/local.properties.example`.
+3. Set `github_token` to a GitHub personal access token with `read:packages`; Meta distributes DAT through GitHub Packages.
+4. Keep the two `mwdat_*` values as `0` while Meta AI Developer Mode is enabled. Use credentials from the Wearables Developer Center for production.
+5. Open the `android/` directory in Android Studio, sync, and install the debug build on your paired Android phone.
+
+The first connection and camera request both open Meta AI for approval. Use the companion's **Connect Meta AI** button first, then start the reader.
+
 ## Controls
 
 - D-pad: move focus between controls.

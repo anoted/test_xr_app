@@ -1,0 +1,6 @@
+# A GitHub personal access token with read:packages is required to download Meta DAT artifacts.
+github_token=github_pat_replace_me
+
+# These defaults are correct only while Developer Mode is enabled in Meta AI.
+mwdat_application_id=0
+mwdat_client_token=0
