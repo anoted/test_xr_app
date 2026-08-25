@@ -1,0 +1,20 @@
+:root { color: #fff; background: #000; font-family: Inter, ui-rounded, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-synthesis: none; }
+* { box-sizing: border-box; }
+html, body { min-width: 100%; min-height: 100%; margin: 0; background: #000; }
+body { overflow: hidden; touch-action: manipulation; }
+button { font: inherit; }
+.glasses-app { position: relative; display: grid; grid-template-rows: auto auto 1fr auto; width: min(100vw, 600px); height: min(100vh, 600px); min-height: 420px; margin: auto; padding: clamp(20px, 5.4vw, 32px); overflow: hidden; background: #000; }
+#scene-host, #scene-host canvas { position: absolute; inset: 0; width: 100% !important; height: 100% !important; pointer-events: none; }
+.app-header, .readout, .controls, .hint { position: relative; z-index: 1; }
+.app-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.eyebrow { margin: 0 0 5px; color: #83ffd0; font-size: 11px; font-weight: 800; letter-spacing: .18em; }
+h1 { margin: 0; font-size: 25px; line-height: 1; letter-spacing: -.04em; }
+.status { margin: 1px 0 0; color: #83ffd0; font-size: 10px; font-weight: 800; letter-spacing: .09em; text-align: right; }
+.readout { display: flex; justify-content: space-between; gap: 12px; margin-top: 18px; padding: 9px 10px; border: 1px solid rgba(127, 255, 207, .45); background: rgba(0, 72, 46, .34); color: #d8fff0; font: 700 10px/1 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .08em; }
+.controls { align-self: end; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.control { display: grid; grid-template-columns: 29px 1fr; align-items: center; min-height: 62px; padding: 10px 13px; border: 1px solid rgba(255, 255, 255, .55); border-radius: 8px; appearance: none; background: rgba(0, 0, 0, .82); color: #fff; font-size: 15px; font-weight: 750; letter-spacing: -.01em; text-align: left; -webkit-tap-highlight-color: transparent; }
+.control-icon { color: #83ffd0; font-size: 24px; line-height: 1; }
+.focusable:focus-visible, .focusable.is-focused { border-color: #fff; outline: 3px solid #83ffd0; outline-offset: 2px; background: rgba(0, 132, 85, .7); box-shadow: 0 0 18px rgba(131, 255, 208, .85); }
+.control[aria-pressed="true"] { border-color: #83ffd0; background: rgba(0, 132, 85, .54); }
+.hint { margin: 15px 0 0; color: #d8fff0; font-size: 11px; font-weight: 650; letter-spacing: .04em; text-align: center; }
+@media (max-height: 470px) { .glasses-app { min-height: 100vh; padding: 16px 22px; } .readout { margin-top: 10px; } .control { min-height: 52px; } .hint { margin-top: 9px; } }

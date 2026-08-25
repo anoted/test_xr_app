@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="A D-pad controlled kinetic glyph for Meta Ray-Ban Display glasses." />
+    <link rel="icon" href="glyph.svg" type="image/svg+xml" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <title>Kinetic Glyph</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="glasses-app" aria-label="Kinetic Glyph controller">
+      <div id="scene-host" aria-hidden="true"></div>
+      <header class="app-header">
+        <div>
+          <p class="eyebrow">KINETIC GLYPH</p>
+          <h1 id="mode-title">Ready</h1>
+        </div>
+        <p id="status" class="status" aria-live="polite">DISPLAY READY</p>
+      </header>
+      <section class="readout" aria-label="Object state">
+        <span id="theme-readout">EMERALD</span>
+        <span id="position-readout">X +0 · Y +0</span>
+      </section>
+      <section class="controls" aria-label="Controls">
+        <button class="focusable control" type="button" data-action="move" aria-pressed="false"><span class="control-icon" aria-hidden="true">✥</span><span>Move</span></button>
+        <button class="focusable control" type="button" data-action="theme"><span class="control-icon" aria-hidden="true">◐</span><span>Theme</span></button>
+        <button class="focusable control" type="button" data-action="spin" aria-pressed="false"><span class="control-icon" aria-hidden="true">↻</span><span>Spin</span></button>
+        <button class="focusable control" type="button" data-action="reset"><span class="control-icon" aria-hidden="true">↺</span><span>Reset</span></button>
+      </section>
+      <p id="hint" class="hint">D-pad to choose · Select to activate</p>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,1 @@
+{"name":"Kinetic Glyph","short_name":"Glyph","description":"A D-pad controlled kinetic glyph for Meta Ray-Ban Display glasses.","display":"standalone","background_color":"#000000","theme_color":"#000000","icons":[{"src":"glyph.svg","sizes":"any","type":"image/svg+xml"}]}
